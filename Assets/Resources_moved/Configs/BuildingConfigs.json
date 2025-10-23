@@ -1,0 +1,39 @@
+{
+    "version": "1.0",
+    "lastUpdated": "2025-10-22 02:38:50",
+    "buildings": [
+        {
+            "id": "BigTree",
+            "size": {
+                "width": 2,
+                "height": 3
+            },
+            "visuals": {
+                "prefabPath": "Assets/Prefabs/Buildings/BigTree.prefab",
+                "spritePath": "Assets/Sprites/Buildings/big_tree.png"
+            }
+        },
+		{
+            "id": "Fuhuodian",
+            "size": {
+                "width": 2,
+                "height": 2
+            },
+            "visuals": {
+                "prefabPath": "Assets/Prefabs/Buildings/Fuhuodian.prefab",
+                "spritePath": "Assets/Sprites/Buildings/fuhuodian.png"
+            }
+        },
+		{
+            "id": "GroupTree",
+            "size": {
+                "width": 9,
+                "height": 3
+            },
+            "visuals": {
+                "prefabPath": "Assets/Prefabs/Buildings/GroupTree.prefab",
+                "spritePath": "Assets/Sprites/Buildings/group_tree_1.png"
+            }
+        }
+    ]
+}
